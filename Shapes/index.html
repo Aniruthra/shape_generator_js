@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shape Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="controls">
+        <h2>Shape Generator</h2>
+        
+        <label for="shapeSelect">Choose a shape:</label>
+        <select id="shapeSelect">
+            <option value="square">Square</option>
+            <option value="rectangle">Rectangle</option>
+            <option value="circle">Circle</option>
+            <option value="triangle">Triangle</option>
+        </select>
+
+        <label for="shapeCount">Number of shapes:</label>
+        <input type="number" id="shapeCount" min="1" value="1">
+
+        <label for="shapeColor">Pick a color:</label>
+        <input type="color" id="shapeColor" value="#3498db">
+
+        <button id="generateBtn">Generate Shapes</button>
+    </div>
+
+    <hr>
+
+    <div id="displayArea">
+        </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
